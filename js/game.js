@@ -39,7 +39,9 @@ class Game {
         
         // Start game loop
         this.gameState = 'playing';
-        audioManager.playBackgroundMusic();
+        if (typeof audioManager !== 'undefined') {
+            audioManager.playBackgroundMusic();
+        }
         this.gameLoop();
     }
     
@@ -313,7 +315,9 @@ class Game {
         ui.floatingTexts = [];
         
         // Restart background music
-        audioManager.playBackgroundMusic();
+        if (typeof audioManager !== 'undefined') {
+            audioManager.playBackgroundMusic();
+        }
         
         // Resume playing
         this.gameState = 'playing';

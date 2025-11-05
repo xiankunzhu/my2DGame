@@ -162,7 +162,7 @@ class Treasure {
     
     collect(player, game) {
         this.active = false;
-        audioManager.playSound('treasurePickup');
+        audioManager?.playSound('treasurePickup');
         
         // Apply treasure effect
         switch (this.type.effect) {

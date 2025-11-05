@@ -219,11 +219,11 @@ class Fish {
         
         if (this.health <= 0) {
             this.active = false;
-            audioManager.playSound('fishHit');
+            audioManager?.playSound('fishHit');
             return true; // Fish died
         }
         
-        audioManager.playSound('fishHit');
+        audioManager?.playSound('fishHit');
         return false;
     }
     

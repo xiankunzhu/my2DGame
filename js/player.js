@@ -42,7 +42,7 @@ class Player {
             }
             
             // Resume audio context on first user interaction
-            audioManager.resumeAudioContext();
+            audioManager?.resumeAudioContext();
         });
         
         document.addEventListener('keyup', (e) => {
@@ -95,7 +95,7 @@ class Player {
         const bulletY = this.y + this.height / 2;
         
         game.addBullet(bulletX, bulletY, this.currentBulletType);
-        audioManager.playSound('shoot');
+        audioManager?.playSound('shoot');
     }
     
     updateEffects(deltaTime) {
@@ -129,7 +129,7 @@ class Player {
         this.invulnerable = true;
         this.invulnerabilityTime = 1000; // 1 second of invulnerability
         
-        audioManager.playSound('playerHit');
+        audioManager?.playSound('playerHit');
         
         if (this.health <= 0) {
             this.health = 0;

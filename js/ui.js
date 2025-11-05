@@ -162,8 +162,8 @@ class UI {
         this.elements.gameOver.classList.remove('hidden');
         
         // Stop background music
-        audioManager.stopBackgroundMusic();
-        audioManager.playSound('gameOver');
+        audioManager?.stopBackgroundMusic();
+        audioManager?.playSound('gameOver');
     }
     
     hideGameOver() {

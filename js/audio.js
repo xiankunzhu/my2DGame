@@ -108,10 +108,10 @@ class AudioManager {
             
             // Stop and restart for loop effect
             setTimeout(() => {
-                oscillat or1.stop();
+                oscillator1.stop();
                 oscillator2.stop();
                 if (this.sounds.backgroundMusic.playing) {
-                    this.playAmbien tLoop();
+                    this.playAmbientLoop();
                 }
             }, 3000);
         } catch (e) {
