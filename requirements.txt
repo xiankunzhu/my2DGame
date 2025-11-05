@@ -1,0 +1,33 @@
+1. use javascript
+2. this is a small game run at canvas
+3. do not import any large library, keep it simple
+4. it is a 2d game
+5. use space button to shoot, aswd to move
+6. a game happen under sea
+7. shoot fish to get score
+8. and pick up treasure to get different bullets
+9. it is a local game only, no need to consider network
+10. but can use score to buy different bullets
+11. have as much as 5 different bullets
+12. different bullets have different effects
+13. different bullets have different prices
+14. different bullets have different speed
+15. different bullets have different damage
+16. different bullets have different appearance
+17. different bullets have different sound effects
+18. there are different types of fish
+19. different types of fish have different speed
+20. different types of fish have different health
+21. different types of fish have different appearance
+22. different types of fish have different score
+23. there are a background picture to show it is under sea
+24. there are some sound effects for shooting, hitting fish, picking treasure
+25. there is a background music to show it is under sea
+26. the game is over when the player health is 0
+27. the player health decrease when hit by fish
+28. the player can get health back by picking health treasure
+29. the player can see current score and health
+30. the player swims at the left side of the screen
+31. the fish come from the right side of the screen
+32. the treasure appear randomly at the screen
+33. the player can not move out of the screen
